@@ -1,315 +1,191 @@
     
+  
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Saima Adin Sinha — The Art of Words</title>
 
-<title>Saima Adin Sinha | Official Portfolio</title>
-
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&family=Noto+Serif+Bengali:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=DM+Sans:wght@300;400;500;600&family=Noto+Serif+Bengali:wght@400;500;600;700&display=swap" rel="stylesheet">
 
 <style>
 :root {
-  --bg: #f8f4ed;
-  --paper: #fffdf9;
-  --wine: #642e3c;
-  --gold: #b18b59;
-  --ink: #302722;
-  --muted: #81766d;
-  --line: #e9dfd2;
+ --bg:#171310;
+ --paper:#f2eade;
+ --wine:#702e3b;
+ --gold:#c5a477;
+ --muted:#a69a8c;
+ --line:#ffffff20;
 }
-
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-  scroll-behavior: smooth;
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+ background:var(--bg);
+ color:var(--paper);
+ font-family:'DM Sans',sans-serif;
+ overflow-x:hidden;
 }
+a{color:inherit;text-decoration:none}
+::selection{background:var(--gold);color:#171310}
 
-body {
-  background: var(--bg);
-  color: var(--ink);
-  font-family: 'DM Sans', sans-serif;
-  line-height: 1.8;
+/* NAVIGATION */
+nav{
+ position:fixed;top:0;width:100%;z-index:100;
+ display:flex;justify-content:space-between;
+ align-items:center;padding:22px 7%;
+ background:#171310d9;
+ backdrop-filter:blur(15px);
+ border-bottom:1px solid var(--line);
 }
-
-a {
-  text-decoration: none;
-  color: inherit;
+.logo{font:italic 24px 'Playfair Display';color:var(--gold)}
+.navlinks{display:flex;gap:25px}
+.navlinks a{
+ font-size:10px;letter-spacing:2px;
+ text-transform:uppercase;color:#d1c4b4;
+ transition:.3s
 }
+.navlinks a:hover{color:var(--gold)}
+.menu{display:none}
 
-nav {
-  position: sticky;
-  top: 0;
-  z-index: 100;
-  background: #f8f4edf2;
-  backdrop-filter: blur(15px);
-  border-bottom: 1px solid var(--line);
-  padding: 17px 7%;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
+/* HERO */
+.hero{
+ min-height:100vh;position:relative;
+ display:flex;align-items:center;
+ padding:140px 9% 90px;
+ overflow:hidden;
+ background:
+ radial-gradient(ellipse at 80% 40%,#632d382e,transparent 55%),
+ linear-gradient(120deg,#171310,#211a18 65%,#33201e);
 }
-
-.logo {
-  font: 600 25px 'Playfair Display', serif;
-  color: var(--wine);
+.hero:before{
+ content:"S";
+ position:absolute;right:4%;top:7%;
+ font:italic 60vw 'Playfair Display';
+ color:#ffffff05;line-height:1;
 }
-
-.navlinks {
-  display: flex;
-  gap: 17px;
-  flex-wrap: wrap;
+.hero-content{position:relative;z-index:2;max-width:850px}
+.overline{
+ font-size:10px;letter-spacing:5px;
+ color:var(--gold);text-transform:uppercase;
 }
-
-.navlinks a {
-  font-size: 12px;
-  color: var(--muted);
-  transition: .3s;
+.hero h1{
+ font:400 clamp(58px,10vw,125px)/.98 'Playfair Display';
+ margin:35px 0 25px;
+ letter-spacing:-4px;
 }
-
-.navlinks a:hover {
-  color: var(--wine);
+.hero h1 em{color:var(--gold);font-weight:400}
+.hero-sub{
+ font:italic 22px 'Playfair Display';
+ color:#d5c5b5;
 }
-
-.hero {
-  min-height: 88vh;
-  padding: 75px 10%;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 50px;
-  background: radial-gradient(circle at 85% 25%, #e8d8c8, transparent 43%);
+.hero-description{
+ max-width:460px;color:var(--muted);
+ font-size:13px;line-height:2;margin-top:25px;
 }
-
-.hero-text {
-  max-width: 560px;
+.hero-buttons{display:flex;gap:18px;margin-top:38px}
+.btn{
+ padding:14px 27px;
+ border:1px solid var(--gold);
+ font-size:10px;letter-spacing:2px;
+ text-transform:uppercase;transition:.3s;
 }
-
-.eyebrow {
-  color: var(--gold);
-  font-size: 11px;
-  letter-spacing: 4px;
-  text-transform: uppercase;
+.btn.primary{background:var(--gold);color:#171310}
+.btn:hover{background:var(--wine);border-color:var(--wine);color:white}
+.hero-index{
+ position:absolute;right:9%;bottom:10%;
+ color:var(--muted);font:italic 15px 'Playfair Display';
 }
+.hero-index span{color:var(--gold)}
 
-h1 {
-  font: 600 clamp(45px, 7vw, 78px)/1.15 'Playfair Display', serif;
-  margin: 22px 0;
+/* GENERAL */
+section{padding:110px 9%}
+.kicker{
+ font-size:10px;letter-spacing:4px;
+ color:var(--gold);text-transform:uppercase;
 }
-
-h1 span {
-  color: var(--wine);
-  font-style: italic;
+.section-title{
+ font:400 clamp(38px,6vw,68px) 'Playfair Display';
+ margin:20px 0;
 }
-
-.hero-text p {
-  color: var(--muted);
-  max-width: 450px;
-  font-size: 15px;
+.section-title em{color:var(--gold)}
+.section-intro{
+ color:var(--muted);font-size:13px;
+ max-width:480px;line-height:2;
 }
+.bengali{font-family:'Noto Serif Bengali',serif}
 
-.btn {
-  display: inline-block;
-  background: var(--wine);
-  color: white;
-  padding: 13px 25px;
-  margin-top: 25px;
-  font-size: 12px;
-  letter-spacing: 1px;
-  transition: .3s;
+/* ABOUT */
+.about{
+ background:var(--paper);color:#29211c;
 }
-
-.btn:hover {
-  background: var(--gold);
-  transform: translateY(-3px);
+.about .section-title{color:#382923}
+.about .section-intro{color:#75675d}
+.about-grid{
+ display:grid;grid-template-columns:1fr 1fr;
+ gap:70px;align-items:center;margin-top:55px;
 }
-
-.profile {
-  width: 310px;
-  height: 410px;
-  flex-shrink: 0;
-  border: 9px solid var(--paper);
-  box-shadow: 0 18px 45px #49352a20;
-  background: #e8d9c9;
-  position: relative;
-  overflow: hidden;
-  display: flex;
-  justify-content: center;
-  align-items: center;
+.quote{
+ font:italic clamp(28px,4vw,48px)/1.5 'Playfair Display';
+ color:var(--wine);
 }
-
-.profile img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
+.quote small{
+ display:block;margin-top:25px;
+ font:10px 'DM Sans';letter-spacing:3px;
+ color:#897b6e;
 }
-
-.photo-placeholder {
-  position: absolute;
-  font: italic 28px 'Playfair Display', serif;
-  color: var(--wine);
+.bio{
+ border-top:1px solid #c9b8a7;
 }
-
-section {
-  padding: 85px 10%;
+.bio-row{
+ display:flex;justify-content:space-between;
+ gap:15px;padding:17px 0;
+ border-bottom:1px solid #d9cbbd;
+ font-size:12px;
 }
+.bio-row span:first-child{color:#967c61}
+.bio-row span:last-child{text-align:right}
 
-.section-head {
-  text-align: center;
-  margin-bottom: 45px;
+/* INTERESTS */
+.interest-grid{
+ display:grid;grid-template-columns:repeat(3,1fr);
+ gap:1px;background:var(--line);
+ margin-top:55px;border:1px solid var(--line);
 }
-
-.section-head h2 {
-  font: 600 42px 'Playfair Display', serif;
-  color: var(--wine);
-  margin: 12px 0;
+.interest{
+ background:var(--bg);padding:35px 28px;
+ min-height:210px;transition:.4s;
 }
-
-.section-head p {
-  color: var(--muted);
-  font-size: 14px;
+.interest:hover{background:#35211f;transform:translateY(-5px)}
+.interest .number{font:italic 14px 'Playfair Display';color:var(--gold)}
+.interest h3{
+ font:25px 'Playfair Display';margin:25px 0 12px;
 }
+.interest p{font-size:12px;color:var(--muted);line-height:1.9}
 
-.about {
-  background: var(--paper);
+/* ACHIEVEMENTS */
+.achievements{
+ background:#e9dfd2;color:#29211c;
 }
-
-.about-grid {
-  display: grid;
-  grid-template-columns: 1fr 1.2fr;
-  gap: 50px;
-  align-items: center;
+.achievements .section-title{color:#382923}
+.achievement-list{margin-top:50px;border-top:1px solid #c8b9a9}
+.achievement{
+ display:grid;grid-template-columns:100px 1fr;
+ gap:25px;padding:28px 0;
+ border-bottom:1px solid #c8b9a9;
 }
+.achievement .number{color:#9b7751;font:italic 24px 'Playfair Display'}
+.achievement h3{font:24px 'Playfair Display';color:var(--wine)}
+.achievement p{font-size:12px;color:#75675d;margin-top:8px}
 
-.quote {
-  font: italic 29px 'Playfair Display', serif;
-  color: var(--wine);
-  line-height: 1.6;
+/* BOOKS */
+.books{background:#201916}
+.books-heading{
+ display:flex;justify-content:space-between;
+ align-items:end;gap:25px;flex-wrap:wrap;
 }
-
-.bio-table {
-  width: 100%;
-  border-collapse: collapse;
+.book-grid{
+ display:grid;grid-template-columns:repeat(3,1fr);
+ gap:35px;margin-top:65px;
 }
-
-.bio-table td {
-  padding: 13px 8px;
-  border-bottom: 1px solid var(--line);
-  font-size: 13px;
-}
-
-.bio-table td:first-child {
-  color: var(--gold);
-  font-weight: 600;
-  width: 38%;
-}
-
-.grid {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 22px;
-}
-
-.card {
-  background: var(--paper);
-  padding: 28px;
-  border: 1px solid var(--line);
-  transition: .35s;
-}
-
-.card:hover {
-  transform: translateY(-7px);
-  box-shadow: 0 15px 35px #49352a15;
-}
-
-.icon {
-  font-size: 28px;
-}
-
-.card h3 {
-  font: 600 23px 'Playfair Display', serif;
-  color: var(--wine);
-  margin: 15px 0 8px;
-}
-
-.card p {
-  color: var(--muted);
-  font-size: 13px;
-  line-height: 1.9;
-}
-
-.achievements {
-  background: #eee5da;
-}
-
-.number {
-  color: var(--gold);
-  font-size: 12px;
-  letter-spacing: 2px;
-}
-
-.books {
-  background: var(--paper);
-}
-
-.book-card {
-  background: var(--bg);
-  border: 1px solid var(--line);
-  overflow: hidden;
-  transition: .3s;
-}
-
-.book-card:hover {
-  transform: translateY(-7px);
-  box-shadow: 0 15px 30px #49352a15;
-}
-
-.book-cover {
-  height: 270px;
-  background: linear-gradient(145deg, #e9d9c7, #b99c86);
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  overflow: hidden;
-  position: relative;
-  padding: 20px;
-}
-
-.book-cover img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  position: absolute;
-  inset: 0;
-}
-
-.book-art {
-  font-family: 'Noto Serif Bengali', 'Playfair Display', serif;
-  font-size: 24px;
-  color: var(--wine);
-  text-align: center;
-  z-index: 1;
-  padding: 15px;
-  border: 1px solid #ffffff80;
-  width: 100%;
-}
-
-.book-art small {
-  display: block;
-  font: 10px 'DM Sans', sans-serif;
-  letter-spacing: 3px;
-  margin-top: 18px;
-}
-
-.book-info {
-  padding: 22px;
-}
-
-.book-info h3 {
-  font: 600 22px 'Playfair Display', serif;
-  color: var(--wine);
-}
-
-.book-info p
+.book
