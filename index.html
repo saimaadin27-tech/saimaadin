@@ -1,10 +1,10 @@
-    
-  
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
 <title>Saima Adin Sinha — The Art of Words</title>
 
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=DM+Sans:wght@300;400;500;600&family=Noto+Serif+Bengali:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -18,174 +18,1018 @@
  --muted:#a69a8c;
  --line:#ffffff20;
 }
-*{margin:0;padding:0;box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{
+
+* {
+ margin:0;
+ padding:0;
+ box-sizing:border-box;
+}
+
+html { scroll-behavior:smooth; }
+
+body {
  background:var(--bg);
  color:var(--paper);
  font-family:'DM Sans',sans-serif;
  overflow-x:hidden;
 }
-a{color:inherit;text-decoration:none}
-::selection{background:var(--gold);color:#171310}
+
+a { color:inherit; text-decoration:none; }
+
+::selection {
+ background:var(--gold);
+ color:#171310;
+}
 
 /* NAVIGATION */
-nav{
- position:fixed;top:0;width:100%;z-index:100;
- display:flex;justify-content:space-between;
- align-items:center;padding:22px 7%;
- background:#171310d9;
+
+nav {
+ position:fixed;
+ top:0;
+ width:100%;
+ z-index:100;
+ display:flex;
+ justify-content:space-between;
+ align-items:center;
+ padding:22px 7%;
+ background:#171310e8;
  backdrop-filter:blur(15px);
  border-bottom:1px solid var(--line);
 }
-.logo{font:italic 24px 'Playfair Display';color:var(--gold)}
-.navlinks{display:flex;gap:25px}
-.navlinks a{
- font-size:10px;letter-spacing:2px;
- text-transform:uppercase;color:#d1c4b4;
- transition:.3s
+
+.logo {
+ font:italic 24px 'Playfair Display';
+ color:var(--gold);
 }
-.navlinks a:hover{color:var(--gold)}
-.menu{display:none}
+
+.navlinks {
+ display:flex;
+ gap:25px;
+}
+
+.navlinks a {
+ font-size:10px;
+ letter-spacing:2px;
+ text-transform:uppercase;
+ color:#d1c4b4;
+ transition:.3s;
+}
+
+.navlinks a:hover { color:var(--gold); }
 
 /* HERO */
-.hero{
- min-height:100vh;position:relative;
- display:flex;align-items:center;
+
+.hero {
+ min-height:100vh;
+ position:relative;
+ display:flex;
+ align-items:center;
  padding:140px 9% 90px;
  overflow:hidden;
  background:
- radial-gradient(ellipse at 80% 40%,#632d382e,transparent 55%),
+ radial-gradient(ellipse at 80% 40%,#632d3835,transparent 55%),
  linear-gradient(120deg,#171310,#211a18 65%,#33201e);
 }
-.hero:before{
+
+.hero:before {
  content:"S";
- position:absolute;right:4%;top:7%;
+ position:absolute;
+ right:4%;
+ top:7%;
  font:italic 60vw 'Playfair Display';
- color:#ffffff05;line-height:1;
+ color:#ffffff05;
+ line-height:1;
 }
-.hero-content{position:relative;z-index:2;max-width:850px}
-.overline{
- font-size:10px;letter-spacing:5px;
- color:var(--gold);text-transform:uppercase;
+
+.hero-layout {
+ width:100%;
+ display:flex;
+ align-items:center;
+ justify-content:space-between;
+ gap:55px;
+ position:relative;
+ z-index:2;
 }
-.hero h1{
- font:400 clamp(58px,10vw,125px)/.98 'Playfair Display';
+
+.hero-content { max-width:750px; }
+
+.overline {
+ font-size:10px;
+ letter-spacing:5px;
+ color:var(--gold);
+ text-transform:uppercase;
+}
+
+.hero h1 {
+ font:400 clamp(58px,8vw,110px)/.98 'Playfair Display';
  margin:35px 0 25px;
  letter-spacing:-4px;
 }
-.hero h1 em{color:var(--gold);font-weight:400}
-.hero-sub{
- font:italic 22px 'Playfair Display';
+
+.hero h1 em {
+ color:var(--gold);
+ font-weight:400;
+}
+
+.hero-sub {
+ font:italic 21px 'Playfair Display';
  color:#d5c5b5;
 }
-.hero-description{
- max-width:460px;color:var(--muted);
- font-size:13px;line-height:2;margin-top:25px;
+
+.hero-description {
+ max-width:460px;
+ color:var(--muted);
+ font-size:13px;
+ line-height:2;
+ margin-top:25px;
 }
-.hero-buttons{display:flex;gap:18px;margin-top:38px}
-.btn{
+
+.hero-buttons {
+ display:flex;
+ gap:18px;
+ flex-wrap:wrap;
+ margin-top:38px;
+}
+
+.btn {
  padding:14px 27px;
  border:1px solid var(--gold);
- font-size:10px;letter-spacing:2px;
- text-transform:uppercase;transition:.3s;
+ font-size:10px;
+ letter-spacing:2px;
+ text-transform:uppercase;
+ transition:.3s;
 }
-.btn.primary{background:var(--gold);color:#171310}
-.btn:hover{background:var(--wine);border-color:var(--wine);color:white}
-.hero-index{
- position:absolute;right:9%;bottom:10%;
- color:var(--muted);font:italic 15px 'Playfair Display';
+
+.btn.primary {
+ background:var(--gold);
+ color:#171310;
 }
-.hero-index span{color:var(--gold)}
+
+.btn:hover {
+ background:var(--wine);
+ border-color:var(--wine);
+ color:white;
+}
+
+/* PROFILE IMAGE */
+
+.hero-photo {
+ width:min(340px,34vw);
+ aspect-ratio:4/5;
+ flex-shrink:0;
+ position:relative;
+}
+
+.hero-photo:before {
+ content:"";
+ position:absolute;
+ inset:-12px;
+ border:1px solid var(--gold);
+ opacity:.6;
+}
+
+.hero-photo img {
+ width:100%;
+ height:100%;
+ object-fit:cover;
+ object-position:center;
+ display:block;
+ filter:contrast(1.03);
+}
+
+.hero-photo:after {
+ content:"";
+ position:absolute;
+ inset:0;
+ background:linear-gradient(to top,#17131055,transparent 45%);
+ pointer-events:none;
+}
+
+.hero-index {
+ position:absolute;
+ right:9%;
+ bottom:5%;
+ color:var(--muted);
+ font:italic 15px 'Playfair Display';
+}
+
+.hero-index span { color:var(--gold); }
 
 /* GENERAL */
-section{padding:110px 9%}
-.kicker{
- font-size:10px;letter-spacing:4px;
- color:var(--gold);text-transform:uppercase;
+
+section { padding:110px 9%; }
+
+.kicker {
+ font-size:10px;
+ letter-spacing:4px;
+ color:var(--gold);
+ text-transform:uppercase;
 }
-.section-title{
+
+.section-title {
  font:400 clamp(38px,6vw,68px) 'Playfair Display';
  margin:20px 0;
 }
-.section-title em{color:var(--gold)}
-.section-intro{
- color:var(--muted);font-size:13px;
- max-width:480px;line-height:2;
+
+.section-title em { color:var(--gold); }
+
+.section-intro {
+ color:var(--muted);
+ font-size:13px;
+ max-width:480px;
+ line-height:2;
 }
-.bengali{font-family:'Noto Serif Bengali',serif}
+
+.bengali { font-family:'Noto Serif Bengali',serif; }
 
 /* ABOUT */
-.about{
- background:var(--paper);color:#29211c;
+
+.about {
+ background:var(--paper);
+ color:#29211c;
 }
-.about .section-title{color:#382923}
-.about .section-intro{color:#75675d}
-.about-grid{
- display:grid;grid-template-columns:1fr 1fr;
- gap:70px;align-items:center;margin-top:55px;
+
+.about .section-title { color:#382923; }
+
+.about .section-intro { color:#75675d; }
+
+.about-grid {
+ display:grid;
+ grid-template-columns:1fr 1fr;
+ gap:70px;
+ align-items:center;
+ margin-top:55px;
 }
-.quote{
+
+.quote {
  font:italic clamp(28px,4vw,48px)/1.5 'Playfair Display';
  color:var(--wine);
 }
-.quote small{
- display:block;margin-top:25px;
- font:10px 'DM Sans';letter-spacing:3px;
+
+.quote small {
+ display:block;
+ margin-top:25px;
+ font:10px 'DM Sans';
+ letter-spacing:3px;
  color:#897b6e;
 }
-.bio{
- border-top:1px solid #c9b8a7;
-}
-.bio-row{
- display:flex;justify-content:space-between;
- gap:15px;padding:17px 0;
+
+.bio { border-top:1px solid #c9b8a7; }
+
+.bio-row {
+ display:flex;
+ justify-content:space-between;
+ gap:15px;
+ padding:17px 0;
  border-bottom:1px solid #d9cbbd;
  font-size:12px;
 }
-.bio-row span:first-child{color:#967c61}
-.bio-row span:last-child{text-align:right}
+
+.bio-row span:first-child { color:#967c61; }
+
+.bio-row span:last-child { text-align:right; }
 
 /* INTERESTS */
-.interest-grid{
- display:grid;grid-template-columns:repeat(3,1fr);
- gap:1px;background:var(--line);
- margin-top:55px;border:1px solid var(--line);
+
+.interest-grid {
+ display:grid;
+ grid-template-columns:repeat(3,1fr);
+ gap:1px;
+ background:var(--line);
+ margin-top:55px;
+ border:1px solid var(--line);
 }
-.interest{
- background:var(--bg);padding:35px 28px;
- min-height:210px;transition:.4s;
+
+.interest {
+ background:var(--bg);
+ padding:35px 28px;
+ min-height:210px;
+ transition:.4s;
 }
-.interest:hover{background:#35211f;transform:translateY(-5px)}
-.interest .number{font:italic 14px 'Playfair Display';color:var(--gold)}
-.interest h3{
- font:25px 'Playfair Display';margin:25px 0 12px;
+
+.interest:hover {
+ background:#35211f;
+ transform:translateY(-5px);
 }
-.interest p{font-size:12px;color:var(--muted);line-height:1.9}
+
+.interest .number {
+ font:italic 14px 'Playfair Display';
+ color:var(--gold);
+}
+
+.interest h3 {
+ font:25px 'Playfair Display';
+ margin:25px 0 12px;
+}
+
+.interest p {
+ font-size:12px;
+ color:var(--muted);
+ line-height:1.9;
+}
 
 /* ACHIEVEMENTS */
-.achievements{
- background:#e9dfd2;color:#29211c;
+
+.achievements {
+ background:#e9dfd2;
+ color:#29211c;
 }
-.achievements .section-title{color:#382923}
-.achievement-list{margin-top:50px;border-top:1px solid #c8b9a9}
-.achievement{
- display:grid;grid-template-columns:100px 1fr;
- gap:25px;padding:28px 0;
+
+.achievements .section-title { color:#382923; }
+
+.achievement-list {
+ margin-top:50px;
+ border-top:1px solid #c8b9a9;
+}
+
+.achievement {
+ display:grid;
+ grid-template-columns:100px 1fr;
+ gap:25px;
+ padding:28px 0;
  border-bottom:1px solid #c8b9a9;
 }
-.achievement .number{color:#9b7751;font:italic 24px 'Playfair Display'}
-.achievement h3{font:24px 'Playfair Display';color:var(--wine)}
-.achievement p{font-size:12px;color:#75675d;margin-top:8px}
+
+.achievement .number {
+ color:#9b7751;
+ font:italic 24px 'Playfair Display';
+}
+    .achievement h3 {
+ font:24px 'Playfair Display';
+ color:var(--wine);
+}
+
+.achievement p {
+ font-size:12px;
+ color:#75675d;
+ margin-top:8px;
+}
 
 /* BOOKS */
-.books{background:#201916}
-.books-heading{
- display:flex;justify-content:space-between;
- align-items:end;gap:25px;flex-wrap:wrap;
+
+.books { background:#201916; }
+
+.books-heading {
+ display:flex;
+ justify-content:space-between;
+ align-items:end;
+ gap:25px;
+ flex-wrap:wrap;
 }
-.book-grid{
- display:grid;grid-template-columns:repeat(3,1fr);
- gap:35px;margin-top:65px;
+
+.book-grid {
+ display:grid;
+ grid-template-columns:repeat(3,1fr);
+ gap:35px;
+ margin-top:65px;
 }
-.book
+
+.book {
+ transition:.4s;
+}
+
+.book:hover { transform:translateY(-10px); }
+
+.book-image {
+ display:block;
+ height:430px;
+ position:relative;
+ overflow:hidden;
+ box-shadow:12px 15px 35px #0008;
+ background:#29211c;
+}
+
+.book-image img {
+ width:100%;
+ height:100%;
+ object-fit:contain;
+ display:block;
+ transition:transform .6s;
+}
+
+.book:hover .book-image img {
+ transform:scale(1.035);
+}
+
+.book-image:after {
+ content:"VIEW COVER ↗";
+ position:absolute;
+ bottom:0;
+ left:0;
+ width:100%;
+ padding:18px;
+ text-align:center;
+ font-size:10px;
+ letter-spacing:3px;
+ color:white;
+ background:linear-gradient(transparent,#000b);
+ opacity:0;
+ transition:.3s;
+}
+
+.book:hover .book-image:after { opacity:1; }
+.book-info { padding:22px 0; }
+
+.book-info h3 {
+ font:23px 'Playfair Display';
+ color:var(--gold);
+}
+
+.book-info p {
+ font-size:11px;
+ color:var(--muted);
+ margin-top:8px;
+ line-height:1.8;
+}
+
+/* CONTACT */
+
+.contact {
+ text-align:center;
+ background:radial-gradient(ellipse at center,#512a302e,transparent 70%);
+}
+
+.contact .section-title { margin:25px auto; }
+
+.contact .section-intro { margin:auto; }
+
+.socials {
+ display:flex;
+ justify-content:center;
+ flex-wrap:wrap;
+ gap:15px;
+ margin-top:40px;
+}
+
+.socials a {
+ border:1px solid var(--line);
+ padding:14px 25px;
+ font-size:10px;
+ letter-spacing:2px;
+ transition:.3s;
+}
+
+.socials a:hover {
+ background:var(--gold);
+ color:#171310;
+ border-color:var(--gold);
+}
+
+/* FOOTER */
+
+footer {
+ padding:30px 7%;
+ border-top:1px solid var(--line);
+ display:flex;
+ justify-content:space-between;
+ gap:15px;
+ flex-wrap:wrap;
+ font-size:10px;
+ color:var(--muted);
+ letter-spacing:1px;
+}
+
+footer span { color:var(--gold); }
+
+/* ANIMATION */
+
+@keyframes appear {
+ from { opacity:0; transform:translateY(25px); }
+ to { opacity:1; transform:translateY(0); }
+}
+
+.hero-content>* {
+ animation:appear 1s both;
+}
+
+.hero-content>*:nth-child(2) { animation-delay:.2s; }
+.hero-content>*:nth-child(3) { animation-delay:.4s; }
+.hero-content>*:nth-child(4) { animation-delay:.6s; }
+.hero-content>*:nth-child(5) { animation-delay:.8s; }
+
+.hero-photo {
+ animation:appear 1.2s both;
+ animation-delay:.4s;
+}
+/* MOBILE RESPONSIVE */
+
+@media(max-width:850px) {
+
+ nav { padding:18px 5%; }
+
+ .navlinks { gap:12px; }
+
+ .navlinks a {
+ font-size:8px;
+ letter-spacing:1px;
+ }
+
+ .logo { font-size:20px; }
+
+ .hero { padding:130px 7% 100px; }
+
+ .hero-layout {
+ flex-direction:column-reverse;
+ align-items:flex-start;
+ gap:40px;
+ }
+
+ .hero-photo {
+ width:min(280px,75vw);
+ align-self:center;
+ }
+
+ .hero h1 { letter-spacing:-2px; }
+
+ .hero-index { right:7%; bottom:3%; }
+
+ section { padding:75px 7%; }
+
+ .about-grid {
+ grid-template-columns:1fr;
+ gap:35px;
+ }
+
+ .interest-grid { grid-template-columns:1fr 1fr; }
+
+ .book-grid {
+ grid-template-columns:1fr;
+ gap:35px;
+ }
+
+ .book { text-align:center; }
+
+ .book-image {
+ height:440px;
+ max-width:340px;
+ margin:auto;
+ }
+
+ .achievement { grid-template-columns:55px 1fr; }
+
+ footer {
+ flex-direction:column;
+ text-align:center;
+ }
+}
+
+@media(max-width:480px) {
+
+ nav {
+ flex-direction:column;
+ gap:13px;
+ }
+
+ .navlinks {
+ width:100%;
+ justify-content:center;
+ flex-wrap:wrap;
+ }
+
+ .interest-grid { grid-template-columns:1fr; }
+
+ .hero h1 { font-size:58px; }
+
+ .hero-buttons { gap:10px; }
+
+ .btn { padding:12px 17px; }
+
+ .hero-sub { font-size:17px; }
+
+ .book-image { height:390px; }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+
+<nav>
+ <a class="logo" href="#home">Saima Adin Sinha.</a>
+
+ <div class="navlinks">
+  <a href="#home">Home</a>
+  <a href="#about">About</a>
+  <a href="#interests">Interests</a>
+  <a href="#achievements">Journey</a>
+  <a href="#books">Books</a>
+  <a href="#contact">Connect</a>
+ </div>
+</nav>
+
+<!-- HERO -->
+
+<header class="hero" id="home">
+
+ <div class="hero-layout">
+
+  <div class="hero-content">
+
+   <div class="overline">
+    The art of words · The beauty of imagination
+   </div>
+
+   <h1>
+    Saima<br>
+    <em>Adin Sinha.</em>
+   </h1>
+
+   <div class="hero-sub">
+    Student · Creative Writer · Aspiring Author
+   </div>
+
+   <p class="hero-description">
+    Somewhere between reality and imagination,
+    I find stories worth telling. This is a little
+    world built with words, curiosity and creativity.
+   </p>
+
+   <div class="hero-buttons">
+    <a class="btn primary" href="#books">
+     Explore My Works ↗
+    </a>
+
+    <a class="btn" href="#about">
+     Discover Me
+    </a>
+   </div>
+
+  </div>
+  <!-- PROFILE PICTURE -->
+
+  <div class="hero-photo">
+   <img src="assets/profile.jpg" alt="Saima Adin Sinha">
+  </div>
+
+ </div>
+
+ <div class="hero-index">
+  <span>01</span> / A PERSONAL ARCHIVE
+ </div>
+
+</header>
+
+<!-- ABOUT -->
+
+<section class="about" id="about">
+
+ <div class="kicker">01 — The person behind the words</div>
+
+ <div class="section-title">
+  A little about <em>me.</em>
+ </div>
+
+ <p class="section-intro">
+  Beyond the pages, beyond the words.
+  A glimpse into the person behind the stories.
+ </p>
+
+ <div class="about-grid">
+
+  <div class="quote bengali">
+   "কিছু অনুভূতি শব্দ হয়ে ওঠে,
+   কিছু গল্প থেকে যায়
+   জীবনের আড়ালে।"
+
+   <small>— A THOUGHT FROM MY WORLD</small>
+  </div>
+
+  <div class="bio">
+
+   <div class="bio-row">
+    <span>Full Name</span>
+    <span>Saima Adin Sinha</span>
+   </div>
+
+   <div class="bio-row">
+    <span>Identity</span>
+    <span>Student & Writer</span>
+   </div>
+
+   <div class="bio-row">
+    <span>Nationality</span>
+    <span>Bangladeshi</span>
+   </div>
+
+   <div class="bio-row">
+    <span>Passion</span>
+    <span>Literature & Storytelling</span>
+   </div>
+
+   <div class="bio-row">
+    <span>Interests</span>
+    <span>Books, Art & Technology</span>
+   </div>
+
+   <div class="bio-row">
+    <span>Ambition</span>
+    <span>To become an Author</span>
+   </div>
+
+  </div>
+
+ </div>
+
+</section>
+
+<!-- INTERESTS -->
+
+<section id="interests">
+
+ <div class="kicker">02 — Beyond the ordinary</div>
+
+ <div class="section-title">
+  Things that make<br><em>me, me.</em>
+ </div>
+
+ <p class="section-intro">
+  A collection of little passions and endless curiosities.
+ </p>
+
+ <div class="interest-grid">
+
+  <div class="interest">
+   <span class="number">01</span>
+   <h3>Literature</h3>
+   <p>Exploring emotions, characters, novels and the magic of words.</p>
+  </div>
+
+  <div class="interest">
+   <span class="number">02</span>
+   <h3>Writing</h3>
+   <p>Creating fictional worlds, poetry and stories from imagination.</p>
+  </div>
+
+  <div class="interest">
+   <span class="number">03</span>
+   <h3>Photography</h3>
+   <p>Capturing the extraordinary hidden in ordinary moments.</p>
+  </div>
+
+  <div class="interest">
+   <span class="number">04</span>
+   <h3>Music</h3>
+   <p>Finding inspiration in melodies and meaningful lyrics.</p>
+  </div>
+
+  <div class="interest">
+   <span class="number">05</span>
+   <h3>Technology</h3>
+   <p>Exploring programming, creativity and the digital world.</p>
+  </div>
+
+  <div class="interest">
+   <span class="number">06</span>
+   <h3>Learning</h3>
+   <p>Collecting knowledge and discovering new perspectives.</p>
+  </div>
+
+ </div>
+
+</section>
+
+<!-- JOURNEY -->
+
+<section class="achievements" id="achievements">
+
+ <div class="kicker">03 — Every step matters</div>
+
+ <div class="section-title">
+  The journey <em>so far.</em>
+ </div>
+
+ <p class="section-intro">
+  A growing collection of academic, literary and creative milestones.
+ </p>
+
+ <div class="achievement-list">
+
+  <div class="achievement">
+   <div class="number">01</div>
+   <div>
+    <h3>Academic Journey</h3>
+    <p>Academic learning, dedication and continuous development.</p>
+   </div>
+  </div>
+
+  <div class="achievement">
+   <div class="number">02</div>
+   <div>
+    <h3>Literary Pursuits</h3>
+    <p>Original fiction, creative writing and independent literary projects.</p>
+   </div>
+  </div>
+
+  <div class="achievement">
+   <div class="number">03</div>
+   <div>
+    <h3>Creative Exploration</h3>
+    <p>Combining writing, photography and digital creativity.</p>
+   </div>
+  </div>
+
+ </div>
+
+</section>
+
+<!-- BOOKS -->
+
+<section class="books" id="books">
+
+ <div class="books-heading">
+
+  <div>
+   <div class="kicker">04 — Stories from my imagination</div>
+
+   <div class="section-title">
+    The literary <em>archive.</em>
+   </div>
+
+   <p class="section-intro">
+    Every story begins somewhere. These are a few of mine.
+   </p>
+  </div>
+
+  <div class="kicker">
+   SELECTED WORKS · 001—003
+  </div>
+
+ </div>
+
+ <div class="book-grid">
+
+  <!-- BOOK 1 -->
+
+  <div class="book">
+
+   <a class="book-image"
+      href="assets/book-sokher-mrityu.jpg"
+      target="_blank"
+      rel="noopener">
+
+    <img
+     src="assets/book-sokher-mrityu.jpg"
+     alt="সখের মৃত্যু book cover">
+
+   </a>
+
+   <div class="book-info">
+    <h3>সখের মৃত্যু</h3>
+    <p>কল্পনা, অনুভূতি ও গল্পের এক ভিন্ন জগৎ।</p>
+   </div>
+
+  </div>
+
+  <!-- BOOK 2 -->
+
+  <div class="book">
+
+   <a class="book-image"
+      href="assets/book-silent-murder.jpg"
+      target="_blank"
+      rel="noopener">
+
+    <img
+     src="assets/book-silent-murder.jpg"
+     alt="Silent Murder book cover">
+
+   </a>
+
+   <div class="book-info">
+    <h3>Silent Murder</h3>
+    <p>A mystery woven with secrets, silence and suspense.</p>
+   </div>
+
+  </div>
+
+  <!-- BOOK 3 -->
+
+  <div class="book">
+
+   <a class="book-image"
+      href="assets/book-digital-frame.jpg"
+      target="_blank"
+      rel="noopener">
+
+    <img
+     src="assets/book-digital-frame.jpg"
+     alt="ডিজিটাল ফ্রেমের বাইরে book cover">
+
+   </a>
+
+   
+   <div class="book-info">
+    <h3>ডিজিটাল ফ্রেমের বাইরে</h3>
+    <p>একটি কল্পিত গল্প, ডিজিটাল জগতের সীমানা পেরিয়ে।</p>
+   </div>
+
+  </div>
+
+ </div>
+
+</section>
+
+<!-- CONTACT -->
+
+<section class="contact" id="contact">
+
+ <div class="kicker">05 — A world beyond this page</div>
+
+ <div class="section-title">
+  Let's stay <em>connected.</em>
+ </div>
+
+ <p class="section-intro">
+  Thank you for taking a little tour through my world.
+  Every connection begins with a hello.
+ </p>
+
+ <div class="socials">
+
+  <!-- FACEBOOK PROFILE -->
+
+  <a href="https://www.facebook.com/share/14yJbsxTdvj/"
+     target="_blank"
+     rel="noopener">
+   FACEBOOK PROFILE ↗
+  </a>
+
+  <!-- FACEBOOK PAGE -->
+
+  <a href="https://www.facebook.com/share/1BJmf6jbmP/"
+     target="_blank"
+     rel="noopener">
+   FACEBOOK PAGE ↗
+  </a>
+
+ </div>
+
+   <div class="book-info">
+    <h3>ডিজিটাল ফ্রেমের বাইরে</h3>
+    <p>একটি কল্পিত গল্প, ডিজিটাল জগতের সীমানা পেরিয়ে।</p>
+   </div>
+
+  </div>
+
+ </div>
+
+</section>
+
+<!-- CONTACT -->
+
+<section class="contact" id="contact">
+
+ <div class="kicker">05 — A world beyond this page</div>
+
+ <div class="section-title">
+  Let's stay <em>connected.</em>
+ </div>
+
+ <p class="section-intro">
+  Thank you for taking a little tour through my world.
+  Every connection begins with a hello.
+ </p>
+
+ <div class="socials">
+
+  <!-- FACEBOOK PROFILE -->
+
+  <a href="https://www.facebook.com/share/14yJbsxTdvj/"
+     target="_blank"
+     rel="noopener">
+   FACEBOOK PROFILE ↗
+  </a>
+
+  <!-- FACEBOOK PAGE -->
+
+  <a href="https://www.facebook.com/share/1BJmf6jbmP/"
+     target="_blank"
+     rel="noopener">
+   FACEBOOK PAGE ↗
+  </a>
+  <a href="https://www.facebook.com/share/1BJmf6jbmP/"
+     target="_blank"
+     rel="noopener">
+   FACEBOOK PAGE ↗
+  </a>
+
+ </div>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+
+ <span>SAIMA ADIN SINHA</span>
+
+ <p>AN ARCHIVE OF WORDS, DREAMS & IMAGINATION.</p>
+
+ <p>© 2026 ALL RIGHTS RESERVED.</p>
+
+</footer>
+
+</body>
+</html>
